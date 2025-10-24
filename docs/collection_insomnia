@@ -1,0 +1,278 @@
+type: collection.insomnia.rest/5.0
+name: TesteBackendNTT
+meta:
+  id: wrk_a4509039d8734ae588588407f2a067d1
+  created: 1761250873967
+  modified: 1761280331193
+  description: ""
+collection:
+  - name: Products
+    meta:
+      id: fld_ca97425104a54b33b330425e739072b7
+      created: 1761268300562
+      modified: 1761268314273
+      sortKey: -1761268300562
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/products"
+        name: Get Products
+        meta:
+          id: req_7b06d2774f0249e6a2086ea99f858fa8
+          created: 1761250874054
+          modified: 1761280549272
+          isPrivate: false
+          description: ""
+          sortKey: -1761268310505
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/products"
+        name: Create Product
+        meta:
+          id: req_089918164af64ed99d254d625bbee591
+          created: 1761268318110
+          modified: 1761280544517
+          isPrivate: false
+          description: ""
+          sortKey: -1761268318110
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Teste 1",
+            	"description": "Teste 1",
+            	"price": 100,
+            	"categoryId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/products/:id"
+        name: Get One Product
+        meta:
+          id: req_2cbe53e2d93c498ca1de2c76ba112be9
+          created: 1761280353924
+          modified: 1761280540607
+          isPrivate: false
+          description: ""
+          sortKey: -1761280353924
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+      - url: "{{ _.BASE_URL }}/products/:id"
+        name: Update Product
+        meta:
+          id: req_ca8c7f3bcd2745dd92cad094f655118d
+          created: 1761280369771
+          modified: 1761280536359
+          isPrivate: false
+          description: ""
+          sortKey: -1761280369771
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+      - url: "{{ _.BASE_URL }}/products/:id"
+        name: Delete Product
+        meta:
+          id: req_8f7ba4dc868b4a3a86907923be296f60
+          created: 1761280393544
+          modified: 1761280531764
+          isPrivate: false
+          description: ""
+          sortKey: -1761280393544
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+  - name: Categories
+    meta:
+      id: fld_39b113669a574e5bb429636cc67bf661
+      created: 1761268503359
+      modified: 1761268503359
+      sortKey: -1761268503359
+      description: ""
+    children:
+      - url: "{{ _.BASE_URL }}/categories"
+        name: Get Categories
+        meta:
+          id: req_9dee0259d50d456e8c41270ef2e5e12b
+          created: 1761268505933
+          modified: 1761280527489
+          isPrivate: false
+          description: ""
+          sortKey: -1761268505933
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/categories"
+        name: Create Category
+        meta:
+          id: req_a24354ed2ef34c468216e1f3244321e6
+          created: 1761280335090
+          modified: 1761280496085
+          isPrivate: false
+          description: ""
+          sortKey: -1761280335090
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.BASE_URL }}/categories/:id"
+        name: Get One Category
+        meta:
+          id: req_f7e038505349489a9eb319e3b97e0b0f
+          created: 1761280419162
+          modified: 1761280521301
+          isPrivate: false
+          description: ""
+          sortKey: -1761280335190
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+      - url: "{{ _.BASE_URL }}/categories/:id"
+        name: Update Category
+        meta:
+          id: req_466ebaf58fe84ee19954899247c57079
+          created: 1761280431023
+          modified: 1761280514075
+          isPrivate: false
+          description: ""
+          sortKey: -1761280335290
+        method: PUT
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+      - url: "{{ _.BASE_URL }}/categories/:id"
+        name: Delete Category
+        meta:
+          id: req_cae1b2c373c547b8be9f8047d636e5d1
+          created: 1761280440901
+          modified: 1761280508248
+          isPrivate: false
+          description: ""
+          sortKey: -1761280335390
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_193ca5d4a99c63f47eb59606cc7de3390ce09671
+    created: 1761250873971
+    modified: 1761250873971
+environments:
+  name: Base Environment
+  meta:
+    id: env_193ca5d4a99c63f47eb59606cc7de3390ce09671
+    created: 1761250873970
+    modified: 1761280485459
+    isPrivate: false
+  data:
+    BASE_URL: http://localhost:3000
